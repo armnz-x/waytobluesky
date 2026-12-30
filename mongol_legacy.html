@@ -1,0 +1,145 @@
+<!doctype html>
+<html lang="mn">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
+<meta name="theme-color" content="#14283a"><title>Мөнх Тэнгэрийн Зам — The Mongol Legacy</title>
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Press+Start+2P&family=Montserrat:wght@500;700;800&display=swap');
+:root{--ink:#101a29;--panel:#172b40;--gold:#e9b84f;--cream:#f5e8c7;--green:#74d65a;--red:#e65c55;--blue:#5bbbd1}
+*{box-sizing:border-box}body{margin:0;background:#101b2b;color:var(--cream);font-family:Montserrat,system-ui,sans-serif;min-height:100vh;display:flex;justify-content:center}.game{width:min(100%,760px);min-height:100vh;background:#14283a;overflow:hidden;position:relative;border-left:3px solid #29465b;border-right:3px solid #29465b}.top{padding:13px 15px 10px;background:#0e1c2c;border-bottom:4px solid #38516a;display:flex;align-items:center;justify-content:space-between;gap:10px}.brand{font-family:'Press Start 2P',monospace;font-size:11px;line-height:1.7;color:#f4d28a}.top small{font-size:10px;color:#a9c1cf}.sound{background:#233e55;color:#fff;border:2px solid #6a8295;padding:9px 11px;font-weight:800;cursor:pointer}.scene{height:clamp(255px,43vh,390px);position:relative;overflow:hidden;background:linear-gradient(#55b9d4 0 48%,#a6d9d9 48% 62%,#6b9a76 62% 100%);border-bottom:5px solid #24384a;image-rendering:pixelated}.sun{position:absolute;width:54px;height:54px;border-radius:50%;background:#f5d78b;right:13%;top:12%;box-shadow:0 0 0 8px #f5d78b22}.mountain{position:absolute;bottom:75px;width:0;height:0;border-left:125px solid transparent;border-right:125px solid transparent;border-bottom:190px solid #4c9caa;filter:drop-shadow(8px 8px 0 #347d91)}.m1{left:-55px}.m2{left:31%;border-bottom-color:#438c9d;transform:scale(1.18)}.m3{right:-65px;border-bottom-color:#367d91}.hill{position:absolute;bottom:55px;left:-5%;width:110%;height:85px;background:#7cae75;border-top:9px solid #b2d18a;border-radius:50% 50% 0 0}.ground{position:absolute;bottom:0;height:65px;width:100%;background:repeating-linear-gradient(90deg,#76503b 0 26px,#875a3e 26px 51px);border-top:12px solid #64b94d}.grass{position:absolute;bottom:53px;left:0;width:100%;height:9px;background:repeating-linear-gradient(90deg,#77d64e 0 24px,#4cae46 24px 48px)}.ger{position:absolute;bottom:65px;right:12%;width:105px;height:70px;background:#e6d5a8;border:5px solid #634b38;border-radius:48% 48% 8px 8px;box-shadow:inset 0 8px #fff0c9}.ger:before{content:'';position:absolute;left:35px;top:-19px;width:28px;height:18px;background:#79553b;border:4px solid #4d382b}.ger:after{content:'';position:absolute;left:43px;bottom:0;width:17px;height:29px;background:#8c5237;border:3px solid #583d2d}.flag{position:absolute;right:10%;bottom:135px;width:5px;height:90px;background:#65452d}.flag:after{content:'ᠮ';position:absolute;top:0;left:5px;background:#b63f39;color:#ffe0a0;padding:5px 10px;border:3px solid #63352f;font-weight:900}.warrior{position:absolute;bottom:58px;left:18%;width:95px;height:140px;filter:drop-shadow(5px 5px 0 #1d3340)}.head{position:absolute;top:12px;left:30px;width:38px;height:38px;background:#d49a6a;border:5px solid #273343;border-radius:35%}.helmet{position:absolute;top:0;left:25px;width:49px;height:23px;background:#9e3430;border:5px solid #263243;border-radius:50% 50% 5px 5px}.body{position:absolute;top:48px;left:19px;width:62px;height:62px;background:#245b83;border:6px solid #25364a;clip-path:polygon(15% 0,85% 0,100% 100%,0 100%)}.belt{position:absolute;top:91px;left:20px;width:60px;height:9px;background:#d7a747;border:3px solid #3c3440}.shield{position:absolute;top:57px;right:-1px;width:32px;height:57px;background:#a6b5bd;border:5px solid #27394c;border-radius:45% 45% 50% 50%}.sword{position:absolute;top:45px;left:0;width:9px;height:75px;background:#cbdce0;border:3px solid #42515d;transform:rotate(23deg)}.sword:after{content:'';position:absolute;bottom:-5px;left:-9px;width:22px;height:7px;background:#d3a94e}.scene-title{position:absolute;top:12px;left:12px;right:12px;text-align:center;font-family:'Press Start 2P',monospace;font-size:clamp(9px,2vw,13px);line-height:1.8;text-shadow:3px 3px #24445a}.status{padding:13px 14px 8px;background:#1a3045}.statusline{display:flex;justify-content:space-between;align-items:center;font-size:12px;font-weight:800;gap:8px}.level{color:#f5ce78}.bar{height:12px;background:#0b1725;border:2px solid #40566a;margin-top:8px}.bar span{display:block;height:100%;background:linear-gradient(90deg,#51c95c,#a2e96a);width:0;transition:width .25s}.stats{display:flex;justify-content:space-between;color:#b8cad3;font-size:11px;margin-top:7px}.hearts{color:#ef6960;letter-spacing:3px}.question-wrap{padding:12px 14px 24px;background:#172b40}.difficulty{display:inline-block;font-family:'Press Start 2P',monospace;font-size:9px;padding:8px 9px;border:2px solid #7d8d9a;background:#20394f;color:#fff0c7;margin-bottom:10px}.question{font-size:clamp(15px,3.5vw,19px);font-weight:800;line-height:1.55;color:#fff4d9;margin:2px 0 14px}.answers{display:grid;grid-template-columns:1fr 1fr;gap:9px}.answer{min-height:62px;text-align:left;background:#253e55;color:#f5ead0;border:3px solid #587084;box-shadow:0 4px #0c1927;padding:10px;font:700 13px Montserrat, sans-serif;cursor:pointer;line-height:1.35}.answer b{color:#e9bd61;margin-right:7px}.answer:active{transform:translateY(3px);box-shadow:0 1px #0c1927}.answer.correct{background:#286447;border-color:#80d48c}.answer.wrong{background:#783c3c;border-color:#ee7770}.answer:disabled{cursor:default;opacity:.9}.feedback{min-height:43px;margin-top:13px;padding:10px;background:#0e1b2a;border-left:4px solid var(--gold);font-size:12px;line-height:1.5;color:#d8e2e4}.next{display:none;width:100%;margin-top:11px;padding:15px;background:linear-gradient(#f3cd70,#d89d37);border:3px solid #704b22;box-shadow:0 5px #68451f;color:#342516;font-weight:900;font-size:14px;cursor:pointer}.next.show{display:block}.footer{padding:0 14px 16px;color:#8099a9;font-size:10px;line-height:1.5;text-align:center}.overlay{position:absolute;inset:0;background:#091522ed;z-index:5;display:flex;align-items:center;justify-content:center;padding:20px}.modal{width:min(100%,480px);background:#1c344b;border:4px solid #b88c43;box-shadow:8px 8px #080f18;padding:22px;text-align:center}.modal h1{font-family:'Press Start 2P',monospace;font-size:clamp(16px,4vw,22px);line-height:1.7;color:#f3d18b}.modal p{font-size:13px;line-height:1.7;color:#d2e0e2}.start{padding:14px 22px;background:#d9a646;border:3px solid #745020;color:#261d12;font-weight:900;font-size:15px;cursor:pointer;margin-top:8px}.hidden{display:none!important}.mapbtn{background:none;border:1px solid #62788b;color:#c7d8de;padding:7px;font-size:10px;cursor:pointer}.toast{font-size:11px;color:#c8d8df;margin-top:8px}
+@media(max-width:430px){.answers{grid-template-columns:1fr}.answer{min-height:52px}.scene{height:270px}.warrior{left:12%}.ger{right:8%}.question-wrap{padding-top:10px}.question{margin-bottom:11px}}
+</style></head>
+<body><main class="game">
+<header class="top"><div><div class="brand">МӨНХ ТЭНГЭРИЙН ЗАМ</div><small>THE MONGOL LEGACY · XIII ЗУУН</small></div><button class="sound" id="soundBtn" aria-label="Дуу">♫ ДУУ: ON</button></header>
+<section class="scene"><div class="sun"></div><div class="mountain m1"></div><div class="mountain m2"></div><div class="mountain m3"></div><div class="hill"></div><div class="ger"></div><div class="flag"></div><div class="warrior"><div class="helmet"></div><div class="head"></div><div class="body"></div><div class="belt"></div><div class="shield"></div><div class="sword"></div></div><div class="grass"></div><div class="ground"></div><div class="scene-title" id="sceneTitle">ИХ ТАЛЫН АЯН ЗАМ</div></section>
+<section class="status"><div class="statusline"><span class="level" id="levelLabel">LEVEL 01 / 100</span><span id="tierLabel">EASY · ЭХЛЭЛ</span><button class="mapbtn" id="restartBtn">↻ ДАХИН</button></div><div class="bar"><span id="progress"></span></div><div class="stats"><span id="xp">XP: 0</span><span class="hearts" id="hearts">♥ ♥ ♥</span><span id="done">0 / 100</span></div></section>
+<section class="question-wrap"><div class="difficulty" id="difficulty">I БҮЛЭГ · EASY</div><div class="question" id="question">Аян замаа эхлүүлэхэд бэлэн үү?</div><div class="answers" id="answers"></div><div class="feedback" id="feedback">Зөв хариултаа сонгож, Монголын түүхийн 100 давааг туул.</div><button class="next" id="nextBtn">ДАРААГИЙН ДАВАА →</button></section>
+<div class="footer">Агуулга: “Монголын нууц товчоо”-ны үйл явдал, дүрүүд, угсаа гарвал, түүхэн уламжлалд тулгуурлав. Түүхэн эх сурвалжийн орчуулга, хувилбараас шалтгаалан нэрийн бичлэг ялгаатай байж болно.</div>
+<div class="overlay" id="intro"><div class="modal"><h1>МӨНХ ТЭНГЭРИЙН ЗАМ</h1><p>XIII зууны Монголын тал нутагт тавтай морил. 100 давааг давж, “Монголын нууц товчоо”-ны мэдлэгээ сорь. Зөв хариулт бүр чамайг Их хааны өргөөнд ойртуулна.</p><p><b>3 бүлэг · 100 асуулт · 3 амь</b><br>Easy 1–31 · Medium 32–66 · Hard 67–100</p><button class="start" id="startBtn">АЯН ЗАМД ГАРАХ</button></div></div>
+<div class="overlay hidden" id="finish"><div class="modal"><h1>ИХ АЯН ДУУСЛАА</h1><p id="finishText">Чи 100 давааг давлаа.</p><button class="start" id="againBtn">ДАХИН ТОГЛОХ</button></div></div>
+</main>
+<script>
+const Q = [
+['“Монголын нууц товчоо”-нд өгүүлснээр Тэмүжиний эцгийг хэн гэдэг вэ?',['Есүхэй баатар','Хотула хан','Амбагай хан','Дай Сэцэн'],0],
+['Тэмүжиний эхийн нэр хэн бэ?',['Сорхагтани','Өэлүн үжин','Бөртэ','Алун гоо'],1],
+['Тэмүжин ямар овог аймагт төрсөн бэ?',['Найман','Хэрэйд','Боржигин','Мэргид'],2],
+['Тэмүжиний төрсөн газрын нэр юу вэ?',['Онон мөрний Дэлүүн болдог','Орхон голын Хархорум','Хэрлэнгийн Аураг','Буйр нуур'],0],
+['Тэмүжиний бага насны анд, хожмын өрсөлдөгч хэн бэ?',['Жамуха','Таян хан','Ван хан','Хасар'],0],
+['Тэмүжиний хатан Бөртэ ямар аймгийн хүн бэ?',['Татар','Онгуд','Хонгирад','Найман'],2],
+['Есүхэй Тэмүжинд хэнийг сүй тавьж өгсөн бэ?',['Сорхагтани','Бөртэ','Есүй','Хулан'],1],
+['Тэмүжин хэдэн хүүтэй байсан бэ?',['Хоёр','Гурав','Дөрөв','Тав'],2],
+['Тэмүжиний ууган хүү хэн бэ?',['Цагадай','Зүчи','Өгэдэй','Толуй'],1],
+['Тэмүжиний дүү нарын нэг, харваач гэдгээрээ алдартай нь хэн бэ?',['Хасар','Боорчи','Зэлмэ','Сүбээдэй'],0],
+['Тэмүжиний отгон дүү хэн бэ?',['Бэлгүтэй','Тэмүгэ отчигин','Хачиун','Хачи'],1],
+['Тэмүжин Бөртэтэй гэрлэхээс өмнө ямар бэлэг өгсөн бэ?',['Алтан бүс','Булган дах','Хар булган дах','Морин хуур'],2],
+['Тэмүжин, Жамуха хоёр анд бололцохдоо ямар ёс үйлдсэн бэ?',['Андгай тангараг өргөсөн','Хаан ширээ хуваасан','Байлдааны гэрээ байгуулсан','Худ ургийн холбоо тогтоосон'],0],
+['Тэмүжинийг олзлогдон баригдахад хүзүүнд нь юу зүүсэн бэ?',['Төмөр гинж','Модон дөнгө','Алтан бугуйвч','Нумны хөвч'],1],
+['Тэмүжинийг Тайчуудын гараас зугтахад тусалсан Сүлдүс овгийн хүн хэн бэ?',['Сорхон шар','Мухулай','Зэв','Шихихутуг'],0],
+['Сорхон шарын хөвгүүдээс Тэмүжинд тусалсан хоёр хүү хэн бэ?',['Боорчи, Зэлмэ','Чимбай, Чулуун','Чилэгэр, Тахай','Хубилай, Зэв'],1],
+['Тэмүжиний анхны үнэнч нөхдийн нэг Боорчи ямар үед тусалсан бэ?',['Алдсан найман морио эрэхэд','Бөртийг аврахад','Татаруудтай найрамдахад','Найманыг дагуулахад'],0],
+['Бөртэ хатныг ямар аймаг булаан авч явсан бэ?',['Татар','Мэргид','Найман','Хэрэйд'],1],
+['Бөртийг буцаан авахад Тэмүжинд тусалсан хүчирхэг холбоотон хэн байв?',['Ван хан Тоорил','Таян хан','Жамуха','Хучар'],0],
+['Ван хан Тоорил ямар аймгийн хан байсан бэ?',['Найман','Хэрэйд','Татар','Ойрад'],1],
+['Тэмүжин, Жамуха хоёрын андлал эцэстээ хэрхэн төгссөн бэ?',['Насан туршийн нөхөрлөл болсон','Өрсөлдөөн, дайсагнал болсон','Хоёр улс байгуулсан','Хамтран баруун зүг нүүсэн'],1],
+['Тэмүжин 1189 оны орчим ямар цол хүртсэн гэж үздэг вэ?',['Гүр хан','Чингис хаан','Хамаг Монголын хан','Таян хан'],2],
+['Тэмүжинийг Чингис хаанд өргөмжилсөн их хуралдай хэдэн онд болсон бэ?',['1189','1206','1211','1227'],1],
+['1206 оны их хуралдай хаана болсон гэж уламжлалд өгүүлдэг вэ?',['Онон мөрний эхэнд','Хэрлэнгийн хөвөөнд','Или голын савд','Орхон голын хөндийд'],0],
+['1206 онд Тэмүжин ямар цол хүртсэн бэ?',['Гүр хан','Чингис хаан','Далай хаан','Таян хан'],1],
+['“Монголын нууц товчоо”-ны гол өгүүлэмж хэний угсаа гарвалаас эхэлдэг вэ?',['Алун гоогоос','Бөртэ үжингээс','Өэлүн үжингээс','Сорхагтани бэхээс'],0],
+['Алун гоогийн домогт хэдэн хүүгийн тухай өгүүлдэг вэ?',['Гурав','Дөрөв','Тав','Зургаа'],2],
+['Алун гоогийн отгон хүү Бодончар хэний өвөг гэж үздэг вэ?',['Боржигин','Хэрэйд','Мэргид','Найман'],0],
+['“Монголын нууц товчоо”-нд Тэмүжиний бага насны хамгийн том бэрхшээлүүдийн нэг юу байв?',['Эцгээсээ хаан ширээ өвлөсөн','Гэр бүл нь овгоосоо хаягдаж, хүнд амьдрал туулсан','Хятадад олзлогдсон','Найманыг захирсан'],1],
+['Тэмүжинийг бага байхад эцэг нь ямар шалтгаанаар нас барсан бэ?',['Дайнд шархадсан','Татаруудад хорлогдсон','Өвчнөөр нас барсан','Мориноос унасан'],1],
+['Тэмүжиний гэр бүл эцгийг нь нас барсны дараа хэнээс тусламжгүй хоцорсон бэ?',['Хэрэйдүүдээс','Тайчууд болон хуучин дагалдагчдаас','Наймануудаас','Тангудуудаас'],1],
+['Тэмүжин, Жамуха хоёрын харилцаанд “анда” гэдэг нь юу гэсэн утгатай вэ?',['Ах дүүгийн андгай холбоо','Худ ургийн холбоо','Дайны олзны хуваарь','Хааны зөвлөх'],0],
+['Чингис хааны эх Өэлүн хөвгүүддээ ямар сургаал хэлдгээрээ алдартай вэ?',['Эв нэгдэл, эвдрэлцлийн хор уршгийг','Зөвхөн ан авын тухай','Худалдааны татварын тухай','Хятадын бичгийн тухай'],0],
+['“Нууц товчоо”-нд эв нэгдлийн бэлгэдэл болгон ямар зүйрлэл хэрэглэдэг вэ?',['Нэг сум амархан хугарна, багц сум хэцүү','Нэг морь олон тэрэг чирнэ','Нэг гол уулыг нураана','Нэг гэрт олон хаан сууна'],0],
+['Тэмүжиний дотнын нөхөр Зэлмэ ямар үйл явдалд үнэнчээ харуулсан бэ?',['Шархадсан Тэмүжинд тусалсан','Хаан ширээг булаасан','Бөртийг авчирсан','Жамухыг барьсан'],0],
+['Чингис хааны есөн өрлөгийн нэгээр алдаршсан жанжин хэн бэ?',['Сүбээдэй','Таян','Гүрбэсү','Дайр-Үсүн'],0],
+['Чингис хааны зарлиг, төрийн хэргийг тэмдэглэх бичгийн албатай холбоотой хүн хэн бэ?',['Шихихутуг','Хасар','Жамуха','Таян хан'],0],
+['Шихихутугт ямар чухал үүрэг хариуцуулсан бэ?',['Улсын зарга, шүүх хэргийг эрхлүүлэх','Мал сүрэг хариулах','Гадаад худалдаа эрхлэх','Хааны морьдыг сургах'],0],
+['1206 оны дараа Чингис хаан улсаа ямар зохион байгуулалтаар хуваарилсан бэ?',['Аравт, зуут, мянгат, түмт','Аймаг, сум, баг','Хошуу, шавь, отог','Зөвхөн овгоор'],0],
+['Монголын цэргийн аравтын тогтолцооны хамгийн жижиг нэгж юу вэ?',['Аравт','Зуут','Мянгат','Түмт'],0],
+['Мянгатын захирагчийг юу гэж нэрлэдэг вэ?',['Мянганы ноён','Зуутын дарга','Түмтийн түшмэл','Хишигтэн'],0],
+['Чингис хааны дэргэдэх шадар хамгаалагчдыг юу гэж нэрлэдэг вэ?',['Хишигтэн','Харуул','Зуут','Өртөө'],0],
+['Хишигтэн цэрэг ямар үүрэгтэй байсан бэ?',['Хааны орд, биеийг хамгаалах','Зөвхөн тариа тарих','Худалдааны татвар авах','Гадаад элч хүргэх'],0],
+['Чингис хааны зарлигийг дамжуулах, мэдээ хүргэхэд ямар тогтолцоо чухал байсан бэ?',['Өртөө','Хуралдай','Анд','Тамга'],0],
+['Их хуралдай гэж юу вэ?',['Ноёд, язгууртнуудын чуулган','Цэргийн жижиг анги','Хааны ордны гал тогоо','Худалдаачдын зах'],0],
+['Чингис хаан хэнийг улсын заргач, шүүхийн эрх мэдэлтэй болгосон бэ?',['Шихихутуг','Боорчи','Зэлмэ','Мухулай'],0],
+['Жамуха ямар цол хүртэж, Чингис хаантай өрсөлдсөн бэ?',['Гүр хан','Таян хан','Ван хан','Далай хан'],0],
+['Жамухыг дэмжсэн аймгуудын нэг аль нь вэ?',['Тайчууд','Хонгирад','Онгуд','Урианхай'],0],
+['Чингис хаан Жамухыг эцэст нь хэрхэн шийтгэсэн тухай “Нууц товчоо”-нд өгүүлдэг вэ?',['Цус гаргалгүй үхүүлэхийг тушаасан','Шууд цөлсөн','Хаан болгосон','Хятадад явуулсан'],0],
+['Татаруудтай хийсэн тэмцлийн дараа Чингис хаан ямар бодлого баримталсан бэ?',['Татарын хүчийг бут цохиж, нэгтгэх','Татарын хаанд дагаар орох','Татаруудтай улсаа хуваах','Татаруудыг баруун тийш нүүлгэх'],0],
+['Татарын Тэмүжин-Үгэ, Хури-Буха нар ямар үйл явдалтай холбоотой вэ?',['Татарын удирдагчид','Найманы хаад','Хэрэйдийн ноёд','Мэргидийн баатрууд'],0],
+['Хэрэйдийн Ван хан Тоорилын Тэмүжинтэй харилцах харилцаа эцэстээ яаж өөрчлөгдсөн бэ?',['Холбоотон байснаа дайсан болсон','Үргэлж дайсан байсан','Тэмүжинд дагаар ороогүй','Хамтран Хятад захирсан'],0],
+['Ван хан Тоорилын хүү хэн бэ?',['Сэнгүм','Таян','Буйруг','Жамуха'],0],
+['Найманы хүчирхэг хан хэн байсан бэ?',['Таян хан','Ван хан','Хотула хан','Амбагай хан'],0],
+['Найманы Таян ханы эхийн нэр хэн бэ?',['Гүрбэсү','Өэлүн','Бөртэ','Сорхагтани'],0],
+['Найманы бичиг хэрэгт хэрэглэж байсан бичиг аль нь вэ?',['Уйгуржин бичиг','Кирилл бичиг','Латин бичиг','Соёмбо'],0],
+['Чингис хаан уйгур бичээч Тататунгаг ямар зорилгоор ашигласан бэ?',['Төрийн бичиг хэрэгт уйгур бичгийг нэвтрүүлэхэд','Морин цэрэг сургахад','Татвар хураахад','Худалдааны зам хаахад'],0],
+['Тататунга ямар улсын тамгыг авч явсан хүн бэ?',['Найманы','Тангудын','Хэрэйдийн','Мэргидийн'],0],
+['Чингис хааны баруун зүгт хийсэн аян дайны гол шалтгаан юу байсан бэ?',['Хорезмын улстай үүссэн зөрчил, элч худалдаачдын хэрэг','Японы довтолгоо','Европын шашны маргаан','Энэтхэгийн урилга'],0],
+['Чингис хааны элч, худалдаачдыг хөнөөсөн хэрэг аль улстай холбоотой вэ?',['Хорезм','Сүн улс','Кидан','Тангуд'],0],
+['Чингис хааны Хорезмын аян дайны үеийн Хорезмын шах хэн бэ?',['Мухаммед II','Жалал ад-Дин','Ала ад-Дин','Өгэдэй'],0],
+['Чингис хааны баруун зүгийн аянд Сүбээдэйтэй хамтран явсан жанжин хэн бэ?',['Зэв','Боорчи','Мухулай','Хасар'],0],
+['Чингис хааны ууган хүү Зүчийн нэртэй холбоотой маргааны гол сэдэв юу байв?',['Уг гарал, төрсөн цаг үеийн эргэлзээ','Цэргийн ур чадвар','Бичиг үсгийн мэдлэг','Худалдааны татвар'],0],
+['Чингис хаан залгамжлагчаар хэнийг сонгосон бэ?',['Өгэдэй','Зүчи','Цагадай','Толуй'],0],
+['Өгэдэйг залгамжлагчаар сонгоход хэн онцгойлон санал гаргасан бэ?',['Чингис хаан өөрөө, гэр бүлийн зөвлөлөөр','Жамуха','Таян хан','Ван хан'],0],
+['Чингис хааны отгон хүү Толуйд ямар уламжлалт үүрэг оногдсон бэ?',['Гал голомт сахих','Баруун зүгийг захирах','Хорезмыг захирах','Хятадын хаан болох'],0],
+['“Гал голомт сахих” уламжлалд хэн голомтоо өвлөн үлдэх ёстой вэ?',['Отгон хүү','Ууган хүү','Хамгийн ахмад охин','Хааны зөвлөх'],0],
+['Чингис хааны охидын нэг Алага бэхи ямар аймагтай ураг барилдсан бэ?',['Онгуд','Татар','Найман','Мэргид'],0],
+['Чингис хааны зарлигаар 1206 оны дараа ямар шашин, шүтлэгт хандлага баримталсан бэ?',['Олон шашинд харьцангуй хүлээцтэй хандсан','Зөвхөн нэг шашныг хүчээр тогтоосон','Бүх шашныг хориглосон','Шашныг төрөөс бүрэн устгасан'],0],
+['“Монголын нууц товчоо”-ны төгсгөлийн хэсэгт Чингис хааны ямар үйл явдал дурдагддаг вэ?',['Тангудын аян дайн, нас баралт','Японыг эзэлсэн нь','Хархорум хот байгуулсан нь','Европт суурьшсан нь'],0],
+['Чингис хаан хэдэн онд нас барсан бэ?',['1227','1206','1215','1241'],0],
+['Чингис хааны нас барсан үеийн аян дайны бай нь аль улс байв?',['Тангуд улс','Сүн улс','Япон','Дели султант улс'],0],
+['“Монголын нууц товчоо” хэдэн бүлэгтэй гэж уламжлалт хэвлэлүүдэд түгээмэл хуваадаг вэ?',['12','8','5','20'],0],
+['“Монголын нууц товчоо”-ны зохиогдсон цаг үеийг судлаачид ерөнхийдөө аль зуунд хамааруулдаг вэ?',['XIII зуун','X зуун','XV зуун','XVII зуун'],0],
+['Зохиолын төгсгөлд гардаг “хулгана жил” нь ямар онтой холбогддог вэ?',['1240','1206','1227','1251'],0],
+['“Монголын нууц товчоо”-ны анхны нэрийн тухайд ямар нэршил уламжлагдсан бэ?',['Монгол-ун ниγуча тобчаан','Алтан товч','Эрдэнийн товч','Судрын чуулган'],0],
+['“Нууц товчоо”-ны зохиогчийн тухайд ямар байр суурь хамгийн зөв бэ?',['Зохиогч нь тодорхойгүй','Рашид ад-Дин бичсэн нь баттай','Чингис хаан өөрөө бичсэн нь баттай','Марко Поло бичсэн'],0],
+['“Монголын нууц товчоо” ямар хэлээр бичигдсэн эх сурвалж вэ?',['Дундад үеийн монгол хэл','Сонгодог латин','Перс хэл','Хятад хэл'],0],
+['“Нууц товчоо”-г судлахад чухал эх сурвалж болсон хятад галигтай хувилбарын гол онцлог юу вэ?',['Монгол үгийг хятад ханзаар авиачлан тэмдэглэсэн','Зөвхөн зурагтай','Кириллээр бичсэн','Перс хэлээр орчуулсан'],0],
+['Тэмүжиний угсаа гарвалын эхэнд гардаг Бөртэ чоно, Гуа марал хоёр юуны тухай домогт гардаг вэ?',['Монголчуудын домогт өвөг дээдэс','Хэрэйдийн хаад','Татарын жанжид','Хорезмын элч'],0],
+['Бодончарын тухай өгүүлэмжид түүний зан чанарыг хэрхэн дүрсэлдэг вэ?',['Энгийн, дорд мэт боловч ухаалаг, овсгоотой','Аймхай, урвагч','Зөвхөн бичээч','Хаан ширээнд шууд суусан'],0],
+['Хабул хан ямар холбоотой хүн бэ?',['Хамаг Монголын эртний хан','Хорезмын шах','Найманы Таян хан','Тангудын хаан'],0],
+['Амбагай ханыг ямар аймаг барьж, Алтан улсад хүргүүлсэн тухай өгүүлдэг вэ?',['Татар','Хэрэйд','Ойрад','Урианхай'],0],
+['Хотула хан ямар уламжлалт зан үйлээрээ алдартай вэ?',['Найр хурим, бүжиг наадам','Далайн аялал','Бичгийн шинэчлэл','Хот байгуулалт'],0],
+['Есүхэй баатар Тэмүжинийг сүй тавихаар авч явах замдаа хэнийд буусан бэ?',['Дай Сэцэнийд','Ван ханыд','Таян ханыд','Сорхон шарынд'],0],
+['Дай Сэцэний охин хэн байсан бэ?',['Бөртэ','Өэлүн','Есүй','Хулан'],0],
+['Тэмүжиний гэр бүл Бөртийг буцаан авахын тулд ямар аймагтай тулалдсан бэ?',['Мэргид','Найман','Тангуд','Онгуд'],0],
+['Мэргидүүдийн довтолгоонд Бөртийг булаасан шалтгааны нэг нь юу байв?',['Өэлүнг Есүхэй булаан авсантай холбоотой өш хонзон','Худалдааны маргаан','Хаан ширээний сонгууль','Шашны зөрчил'],0],
+['Чингис хаан, Ван хан хоёрын эвдрэлцэлд нөлөөлсөн хүчин зүйлсийн нэг юу вэ?',['Улс төрийн эрх мэдэл, ураг холбооны зөрчил','Далайн худалдаа','Хятадын бичгийн маргаан','Шашны шинэчлэл'],0],
+['Найманы Таян хан Чингис хааны хүчийг хэрхэн үнэлсэн тухай өгүүлдэг вэ?',['Монголчуудын хүч нэмэгдэж байгааг анзаарсан','Монголчуудыг огт мэдээгүй','Чингис хааныг өөрийн жанжин болгосон','Хамтран Хорезм руу явсан'],0],
+['Найманы Таян ханы хүү Күчүлүг хожим хаашаа дүрвэсэн бэ?',['Хар Кидан улс руу','Япон руу','Тангуд руу','Сүн улс руу'],0],
+['Чингис хаан 1204 оны орчим аль хүчийг бут цохисноор тал нутгийн гол өрсөлдөгчөө дарсан бэ?',['Найман','Сүн','Хорезм','Тангуд'],0],
+['Мухулайд Чингис хаан ямар цол олгосон бэ?',['Го ван','Гүр хан','Таян хан','Ван хан'],0],
+['Мухулай голчлон ямар чиглэлд аян дайныг удирдсан бэ?',['Хятадын Алтан улс руу','Хорезм руу','Япон руу','Энэтхэг рүү'],0],
+['Зэв жанжин анх Чингис хаантай хэрхэн холбогдсон бэ?',['Дайснаас дагаар орж, үнэнч жанжин болсон','Хааны хүү байсан','Найманы хан байсан','Хорезмын элч байсан'],0],
+['Зэвийн анхны нэр хэн байсан бэ?',['Жүрчидэй','Сүбээдэй','Борохул','Шихихутуг'],0],
+['Сүбээдэй баатар ямар гаралтай гэж тэмдэглэгддэг вэ?',['Урианхай','Хэрэйд','Найман','Татар'],0],
+['Чингис хааны “Их засаг”-ийн тухайд түүхчид ямар болгоомжтой байр суурь баримталдаг вэ?',['Бүрэн эх нь хадгалагдаагүй, агуулгыг бусад мэдээнээс сэргээн судалдаг','Бүрэн эх нь Нууц товчоонд бий','Зөвхөн шүлгийн хэлбэртэй','XVI зуунд зохиосон нь баттай'],0],
+['Чингис хааны төрийн зохион байгуулалтын нэг гол зарчим юу байв?',['Гавьяа, үнэнч байдлыг харгалзан алба тушаал олгох','Зөвхөн язгуур угсаагаар томилох','Бүх аймгийг тусгаарлах','Цэргийн албыг хориглох'],0],
+['Чингис хаан дайснаа дагаар оруулахдаа ямар бодлого түгээмэл хэрэглэсэн бэ?',['Дагаар орсон хүмүүсийг цэрэг, төрийн албанд нэгтгэх','Бүгдийг нүүлгэн зайлуулах','Бүх эд хөрөнгийг устгах','Зөвхөн худалдаачин болгох'],0]
+];
+// Shuffle answer positions so the correct choice is not predictable.
+for (const q of Q) {
+  const correct = q[1][q[2]];
+  for (let i = q[1].length - 1; i > 0; i--) {
+    const j = Math.floor(Math.random() * (i + 1));
+    [q[1][i], q[1][j]] = [q[1][j], q[1][i]];
+  }
+  q[2] = q[1].indexOf(correct);
+}
+let level=1,lives=3,xp=0,answered=false,sound=true,unlocked=1;
+const $=id=>document.getElementById(id);
+function tone(freq,dur=0.12,type='square',vol=.045){if(!sound)return;try{const c=tone.ctx||(tone.ctx=new(window.AudioContext||window.webkitAudioContext)());const o=c.createOscillator(),g=c.createGain();o.type=type;o.frequency.value=freq;g.gain.setValueAtTime(vol,c.currentTime);g.gain.exponentialRampToValueAtTime(.001,c.currentTime+dur);o.connect(g);g.connect(c.destination);o.start();o.stop(c.currentTime+dur)}catch(e){}}
+function sfx(kind){if(kind==='ok'){tone(520,.09);setTimeout(()=>tone(780,.16),90)}else if(kind==='bad'){tone(170,.22,'sawtooth')}else if(kind==='win'){[440,554,659,880].forEach((f,i)=>setTimeout(()=>tone(f,.18),i*100))}else tone(300,.1)}
+function tier(n){return n<=31?['EASY','I БҮЛЭГ · ЭХЛЭЛ']:n<=66?['MEDIUM','II БҮЛЭГ · ДАЙЧИН']:['HARD','III БҮЛЭГ · ИХ ХААН']}
+function render(){const q=Q[level-1];$('levelLabel').textContent=`LEVEL ${String(level).padStart(2,'0')} / 100`;$('tierLabel').textContent=tier(level)[0];$('difficulty').textContent=tier(level)[1];$('progress').style.width=((level-1)/100*100)+'%';$('xp').textContent='XP: '+xp;$('done').textContent=(level-1)+' / 100';$('hearts').textContent='♥ '.repeat(lives)+'♡ '.repeat(3-lives);$('question').textContent=q[0];$('feedback').textContent='Зөв хариултаа сонго. Түүхэн мэдлэгээ сорь.';$('nextBtn').classList.remove('show');$('answers').innerHTML='';answered=false;$('sceneTitle').textContent=level<32?'ИХ ТАЛЫН АЯН ЗАМ':level<67?'ТУЛАЛДААНЫ ТАЛБАР':'ИХ ХААНЫ ӨРГӨӨ';q[1].forEach((a,i)=>{const b=document.createElement('button');b.className='answer';b.innerHTML=`<b>${['A','B','C','D'][i]}.</b> ${a}`;b.onclick=()=>choose(i,b);$('answers').appendChild(b)})}
+function choose(i,btn){if(answered)return;const q=Q[level-1],all=[...$('answers').children];all.forEach(b=>b.disabled=true);answered=true;if(i===q[2]){btn.classList.add('correct');xp+=10;$('feedback').textContent='ЗӨВ! +10 XP. Чи дараагийн даваанд хүрлээ.';sfx('ok')}else{btn.classList.add('wrong');all[q[2]].classList.add('correct');lives--; $('feedback').textContent='Буруу хариулт. Зөв хариулт: '+q[1][q[2]]+'.';sfx('bad');if(lives<=0){$('feedback').textContent+=' Гурван амь дууслаа. Энэ level-ийг дахин оролдоно.';$('nextBtn').textContent='ДАХИН ОРОЛДОХ ↻';$('nextBtn').onclick=()=>{lives=3;render()};$('nextBtn').classList.add('show');$('hearts').textContent='♡ ♡ ♡';return}}$('hearts').textContent='♥ '.repeat(Math.ceil(lives))+'♡ '.repeat(3-Math.ceil(lives));$('nextBtn').textContent=level===100?'ЯЛАЛТАА ҮЗЭХ ★':'ДАРААГИЙН ДАВАА →';$('nextBtn').onclick=next;$('nextBtn').classList.add('show')}
+function next(){if(level===100){$('finishText').textContent=`100 давааг давж, ${xp} XP цуглууллаа. Чи Монголын нууц товчооны аян замыг тууллаа.`;$('finish').classList.remove('hidden');sfx('win');return}level++;unlocked=Math.max(unlocked,level);render()}
+$('startBtn').onclick=()=>{$('intro').classList.add('hidden');render();tone(440,.12)};$('soundBtn').onclick=()=>{sound=!sound;$('soundBtn').textContent='♫ ДУУ: '+(sound?'ON':'OFF');if(sound)sfx('ok')};$('restartBtn').onclick=()=>{if(confirm('Тоглоомыг эхнээс нь эхлүүлэх үү?')){level=1;lives=3;xp=0;render()}};$('againBtn').onclick=()=>{$('finish').classList.add('hidden');level=1;lives=3;xp=0;render()};
+// Keep a simple local checkpoint; no account or server required.
+try{const saved=JSON.parse(localStorage.getItem('mongolLegacySave')||'null');if(saved&&saved.level>1&&saved.level<=100){level=saved.level;xp=saved.xp||0;unlocked=level}}catch(e){}
+window.addEventListener('beforeunload',()=>{try{localStorage.setItem('mongolLegacySave',JSON.stringify({level,xp}))}catch(e){}});
+</script></body></html>
